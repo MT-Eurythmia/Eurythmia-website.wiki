@@ -1,0 +1,51 @@
+# Écrire un article sur le blog
+
+(Note: ce qui suit requiert le droit d'accès en écriture au dépôt)
+
+Pré-requis: un clone à jour du dépôt.
+
+# 1. Écrire l'article au format MarkDown.
+
+Ajouter ce front matter en haut du fichier:
+
+Pour un article en français:
+```markdown
+---
+layout: default_fr
+tab: Blog
+title: <titre>
+---
+```
+
+Pour un article en anglais:
+```markdown
+---
+layout: default
+tab: Blog
+title: <titre>
+---
+```
+
+# 2. Enregister le fichier dans le dossier `_posts`
+
+Il doit être nommé selon ce format:
+```
+ANNÉE-MOIS-JOUR-TITRE.md
+```
+Exemples:
+```
+2011-12-31-new-years-eve-is-awesome.md
+2012-09-12-how-to-write-a-blog.md
+```
+
+# 3. Recompiler
+
+```
+jekyll build
+```
+
+# 4. Envoyer sur le dépôt
+
+```
+git add . && git commit && git push origin master
+```
