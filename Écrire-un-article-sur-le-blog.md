@@ -2,7 +2,9 @@
 
 (Note: ce qui suit requiert le droit d'accès en écriture au dépôt)
 
-Pré-requis: un clone à jour du dépôt.
+Pré-requis:
+* Un clone à jour du dépôt.
+* [Jekyll](http://jekyllrb.com) (*à jour*).
 
 # 1. Écrire l'article au format MarkDown.
 
