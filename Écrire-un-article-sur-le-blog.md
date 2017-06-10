@@ -13,18 +13,18 @@ Ajouter ce front matter en haut du fichier:
 Pour un article en français:
 ```markdown
 ---
-layout: default_fr
-tab: Blog
+layout: post_fr
 title: <titre>
+author: <nom de l'auteur>
 ---
 ```
 
 Pour un article en anglais:
 ```markdown
 ---
-layout: default
-tab: Blog
+layout: post
 title: <titre>
+author: <nom de l'auteur>
 ---
 ```
 
